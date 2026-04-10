@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <a href="#about">About</a>
+  <a href="#team">Team</a>
+  <a href="#contact">Contacts</a>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+  <h2>Welcome to Our Group</h2>
+  <p>We are 5 students collaborating and sharing our roles and skills.</p>
+  <button onclick="alert('Welcome to our group portfolio!')">Click Me</button>
+</div>
+
+<!-- About Section -->
+<section id="about">
+  <div class="box">
+    <h2>About the Group</h2>
+    <p>This group consists of five students collaborating for academic purposes. Each member has a specific role and contributes their skills to complete group activities efficiently.</p>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section id="team">
+  <div class="box">
+    <h2>Group Members</h2>
+    <div class="grid">
+
+      <div class="team-card" onclick="openModal('modal1')">
+        <h3>Ezekiel Sabino</h3>
+        <p><b>Role:</b> Designer</p>
+        <p><b>Course:</b> BSIT</p>
+      </div>
+
+      <div class="team-card" onclick="openModal('modal2')">
+        <h3>Nica Eunice Golez</h3>
+        <p><b>Role:</b> Programmer</p>
+        <p><b>Course:</b> BSIT</p>
+      </div>
+
+      <div class="team-card" onclick="openModal('modal3')">
+        <h3>Nilo Lawrence Garcia</h3>
+        <p><b>Role:</b> Tester</p>
+        <p><b>Course:</b> BSIT</p>
+      </div>
+
+      <div class="team-card" onclick="openModal('modal4')">
+        <h3>Samantha Angel Calasara</h3>
+        <p><b>Role:</b> Researcher</p>
+        <p><b>Course:</b> BSIT</p>
+      </div>
+
+      <div class="team-card" onclick="openModal('modal5')">
+        <h3>Vladimir Rongavilla</h3>
+        <p><b>Role:</b> Researcher</p>
+        <p><b>Course:</b> BSIT</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <div class="box">
+    <h2>Contacts</h2>
+    <p>You can reach our group members through the following emails and phone numbers:</p>
+    
+      <div class="contact-member">
+      <h3>Ezekiel Sabino</h3>
+      <p><b>Email:</b> sabinoezekiel_bsit@plmun.edu.ph</p>
+      <p><b>Contact Number:</b> 0951 063 242</p>
+    </div>
+
+    <div class="contact-member">
+      <h3>Nica Eunice Golez</h3>
+      <p><b>Email:</b> goleznicaeunice_bsit@plmun.edu.ph</p>
+      <p><b>Contact Number:</b> 0948 907 5978</p>
+    </div>
+
+    <div class="contact-member">
+      <h3>Nilo Lawrence Garcia</h3>
+      <p><b>Email:</b> garcianilolawrence_bsit@plmun.edu.ph</p>
+      <p><b>Contact Number:</b> 0985 897 6892</p>
+    </div>
+
+    <div class="contact-member">
+      <h3>Samantha Angel Calasara</h3>
+      <p><b>Email:</b> balbuenasamanthaangel_bsit@plmun.edu.ph</p>
+      <p><b>Contact Number:</b> 0910 806 5648</p>
+    </div>
+
+    <div class="contact-member">
+      <h3>Vladimir Rongavilla</h3>
+      <p><b>Email:</b> rongavillavladimir_bsit@plmun.edu.ph</p>
+      <p><b>Contact Number:</b> 0906 775 7053</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Group Portfolio</p>
+</footer>
+
+<!-- Modals -->
+<!-- Member 1 -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1')">&times;</span>
+    <h3>Ezekiel Sabino</h3>
+    <img src="Photos/ezekiel/eze.jpg" alt="Ezekiel Sabino">
+    <p>My name is Ezekiel Sabino, and I am 18 years old, born on August 17, 2007. I live in Uppersucat, Muntinlupa City. I enjoy playing online games, practicing basketball, and drawing, which allow me to have fun, stay active, and express my creativity. I look forward to exploring my interests further and learning new skills as I grow.</p>
+  </div>
+</div>
+
+<!-- Member 2 -->
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2')">&times;</span>
+    <h3>Nica Eunice Golez</h3>
+    <img src="Photos/Nica/nica.jpg" alt="Nica Eunice Golez">
+    <p>My name is Nica Eunice Golez, and I am 18 years old, born on July 25, 2007. I live at 133 St. Cena, Alabang, Muntinlupa City. One of my favorite hobbies is watching movies, which allows me to relax, enjoy stories, and explore different ideas. I look forward to discovering more films and experiences in the years ahead.</p>
+  </div>
+</div>
+
+<!-- Member 3 -->
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3')">&times;</span>
+    <h3>Nilo Lawrence Garcia</h3>
+    <img src="Photos/Nilo/nilo.jpg" alt="Nilo Lawrence Garcia">
+    <p>My name is Nilo Lawrence Garcia, and I am 20 years old, born on December 23, 2005. I live at 172 Bautista Street, Bayanan, Muntinlupa City. I enjoy playing online games and practicing videography, which allow me to have fun, explore my creativity, and develop new skills. I look forward to learning more and pursuing my interests in the years ahead.</p>
+  </div>
+</div>
+
+<!-- Member 4 -->
+<div id="modal4" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4')">&times;</span>
+    <h3>Samantha Angel Calasara</h3>
+    <img src="Photos/Samantha/sam.jpg" alt="Samantha Angel Calasara">
+    <p>My name is Samantha Angel Balbuena, and I am 18 years old, born on September 29, 2007. I live at Damaso Aquino Compound, Cupang, Muntinlupa City. I enjoy reading, which helps me learn and expand my imagination, playing badminton, which keeps me active and disciplined, and listening to music, which allows me to relax and express my emotions. I look forward to learning, growing, and discovering new experiences in the years ahead.</p>
+  </div>
+</div>
+
+<!-- Member 5 -->
+<div id="modal5" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal5')">&times;</span>
+    <h3>Vladimir Rongavilla</h3>
+    <img src="Photos/Vlad/vlad.jpg" alt="Vladimir Rongavilla">
+    <p>My name is Vladimir Rongavilla, and I am 18 years old, born on October 24, 2007. I live at 55 Purok 1, Cupang, Muntinlupa City. I enjoy playing sports, which keeps me active and helps me work with others, and online games, which let me relax and connect with friends. I look forward to learning, growing, and discovering new experiences in the years ahead.</p>
+  </div>
+</div>
+
+
+<script>
+function openModal(id) {
+  document.getElementById(id).style.display = 'flex';
+}
+function closeModal(id) {
+  document.getElementById(id).style.display = 'none';
+}
+</script>
+
+</body>
+</html>
